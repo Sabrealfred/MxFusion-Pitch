@@ -134,8 +134,8 @@ export const Slide06FinancialModel: SlideDefinition = {
           <div className="bg-yellow-50 border border-yellow-200 rounded p-4">
             <div className="font-semibold text-yellow-700 uppercase tracking-wide text-xs mb-2">Caso conservador</div>
             <p>
-              LOI conversion 50%, rendimientos 10%, tokenización 20% → EBITDA US$11.2M, IRR 22%, payback 18 meses (sigue >coste
-              capital).
+              LOI conversion 50%, rendimientos 10%, tokenización 20% → EBITDA US$11.2M, IRR 22%, payback 18 meses (sigue &gt; coste
+              de capital).
             </p>
           </div>
           <div className="bg-green-50 border border-green-200 rounded p-4">
