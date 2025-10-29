@@ -2,166 +2,137 @@ import type { SlideDefinition } from '../types/slides';
 
 export const Slide07InvestmentTerms: SlideDefinition = {
   type: 'content',
-  title: 'Investment Structure',
-  subtitle: 'Two flexible options aligned to institutional capital preferences',
+  title: 'Condiciones de inversión',
+  subtitle: 'Facilidad equity + crédito estructurado alineada al despliegue de adquisiciones',
   content: (
     <div className="space-y-8">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-sm md:text-base">
-        <div className="border border-slate-300">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm md:text-base">
+        <div className="border border-slate-200 rounded-lg overflow-hidden">
           <div className="bg-slate-900 text-white p-4">
-            <div className="text-sm uppercase tracking-wide text-slate-400 mb-1">Option 1</div>
-            <h3 className="text-lg font-semibold">Hybrid Equity + AUM</h3>
+            <div className="text-xs uppercase tracking-wide text-slate-400 mb-1">Tramo A</div>
+            <h3 className="text-lg font-semibold">Equity preferente Serie A</h3>
           </div>
-          <div className="p-5 space-y-3">
+          <div className="p-6 space-y-4 text-slate-700">
             <div>
-              <div className="text-2xl font-light text-slate-900 mb-1">$5M</div>
-              <div className="text-sm text-slate-600">Total Commitment</div>
+              <div className="text-2xl font-light text-slate-900 mb-1">$20M</div>
+              <div className="text-sm text-slate-500">Capital objetivo</div>
             </div>
-            <div className="pt-4 border-t border-slate-200">
-              <div className="text-sm font-semibold uppercase tracking-wide text-slate-900 mb-2">Structure</div>
-              <div className="space-y-3 text-sm md:text-base">
-                <div className="bg-blue-50 p-3 space-y-2">
-                  <div className="font-semibold text-blue-900 mb-1">$2M SAFE</div>
-                  <ul className="space-y-1 text-slate-700 text-sm md:text-base">
-                    <li>• $18M pre-money cap</li>
-                    <li>• 20% discount to next institutional round</li>
-                    <li>• MFN, pro-rata, information rights</li>
-                  </ul>
-                </div>
-                <div className="bg-green-50 p-3 space-y-2">
-                  <div className="font-semibold text-green-900 mb-1">$3M AUM Allocation</div>
-                  <ul className="space-y-1 text-slate-700 text-sm md:text-base">
-                    <li>• 1.5% management / 35% performance fee</li>
-                    <li>• 18-month management fee rebate (cap $67.5K)</li>
-                    <li>• Monthly liquidity (30-day notice)</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div className="pt-4 border-t border-slate-200">
-              <div className="text-sm font-semibold uppercase tracking-wide text-slate-900 mb-2">Investor Profile</div>
-              <div className="text-sm md:text-base text-slate-700 leading-relaxed">Balanced equity upside with direct exposure to baseline cash flows</div>
+            <ul className="space-y-2">
+              <li>• Valoración pre-money objetivo: US$120M (post money US$140M).</li>
+              <li>• Preferencia de liquidez 1.5× no participativa.</li>
+              <li>• Derechos pro-rata, información y veto en apalancamiento &gt;2.5×.</li>
+              <li>• 1 asiento en consejo + 1 observador.</li>
+            </ul>
+            <div className="text-sm text-slate-500">
+              Uso: cierre de adquisiciones (8 targets) + costeo inicial de integración IA/Web3.
             </div>
           </div>
         </div>
 
-        <div className="border border-slate-300">
+        <div className="border border-slate-200 rounded-lg overflow-hidden">
           <div className="bg-slate-900 text-white p-4">
-            <div className="text-sm uppercase tracking-wide text-slate-400 mb-1">Option 2</div>
-            <h3 className="text-lg font-semibold">Pure Equity</h3>
+            <div className="text-xs uppercase tracking-wide text-slate-400 mb-1">Tramo B</div>
+            <h3 className="text-lg font-semibold">Línea de crédito revolvente</h3>
           </div>
-          <div className="p-5 space-y-3">
+          <div className="p-6 space-y-4 text-slate-700">
             <div>
-              <div className="text-2xl font-light text-slate-900 mb-1">$5M</div>
-              <div className="text-sm text-slate-600">Total Commitment</div>
+              <div className="text-2xl font-light text-slate-900 mb-1">$15M</div>
+              <div className="text-sm text-slate-500">Compromiso inicial</div>
             </div>
-            <div className="pt-4 border-t border-slate-200">
-              <div className="text-sm font-semibold uppercase tracking-wide text-slate-900 mb-2">Structure</div>
-              <div className="space-y-3 text-sm md:text-base">
-                <div className="bg-purple-50 p-3 space-y-2">
-                  <div className="font-semibold text-purple-900 mb-1">$5M SAFE</div>
-                  <ul className="space-y-1 text-slate-700 text-sm md:text-base">
-                    <li>• $18M pre-money cap</li>
-                    <li>• 20% discount</li>
-                    <li>• MFN, pro-rata, and information rights</li>
-                    <li>• Board observer seat</li>
-                  </ul>
-                </div>
-                <div className="bg-slate-100 p-3 space-y-2">
-                  <div className="font-semibold text-slate-900 mb-1">No AUM Exposure</div>
-                  <div className="text-sm md:text-base text-slate-700 leading-relaxed">Maximizes participation in enterprise value creation</div>
-                </div>
-              </div>
-            </div>
-            <div className="pt-4 border-t border-slate-200">
-              <div className="text-sm font-semibold uppercase tracking-wide text-slate-900 mb-2">Investor Profile</div>
-              <div className="text-sm md:text-base text-slate-700 leading-relaxed">Investors prioritizing equity multiple and Series A/B follow-on rights</div>
+            <ul className="space-y-2">
+              <li>• Tasa SOFR + 450 bps, covenant DSCR &gt;1.8×.</li>
+              <li>• Garantía: comisiones recurrentes + prenda sobre acciones de SPVs.</li>
+              <li>• Periodo de disposiciones 24 meses, amortización bullet año 5.</li>
+              <li>• Step-up de margen si apalancamiento &gt;2.0×.</li>
+            </ul>
+            <div className="text-sm text-slate-500">
+              Uso: CAPEX tecnológico (US$14.4M), working capital y buffers regulatorios.
             </div>
           </div>
         </div>
       </div>
 
-      <div className="border border-slate-200">
-        <div className="bg-slate-50 p-4 border-b border-slate-200">
-          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Investor Protections & Timeline</h3>
+      <div className="border border-slate-200 rounded-lg">
+        <div className="bg-slate-50 px-6 py-4 border-b border-slate-200">
+          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Estructura de retornos</h3>
         </div>
-        <div className="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-base text-slate-700">
-          <div>
-            <div className="font-semibold text-slate-900 mb-1">Governance</div>
-            <ul className="space-y-1">
-              <li>• MFN + pro-rata rights across both options</li>
-              <li>• Board observer seat (Option 2) / quarterly reporting (Option 1)</li>
-              <li>• Protective provisions on additional debt and related-party transactions</li>
+        <div className="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 text-sm md:text-base text-slate-700">
+          <div className="bg-emerald-50 border border-emerald-100 rounded-lg p-4">
+            <div className="text-xs uppercase tracking-wide text-emerald-700 font-semibold mb-2">Dividendo preferente</div>
+            <p>8% preferente acumulativo pagadero a partir del mes 18 (una vez completada integración).</p>
+          </div>
+          <div className="bg-blue-50 border border-blue-100 rounded-lg p-4">
+            <div className="text-xs uppercase tracking-wide text-blue-700 font-semibold mb-2">Waterfall</div>
+            <ul className="list-disc list-inside text-sm">
+              <li>80/20 GP-LP hasta 18% IRR.</li>
+              <li>70/30 entre 18-30% IRR.</li>
+              <li>60/40 &gt;30% IRR.</li>
             </ul>
           </div>
-          <div>
-            <div className="font-semibold text-slate-900 mb-1">Liquidity Roadmap</div>
-            <ul className="space-y-1">
-              <li>• SRO acquisition close: Q1 2026 (pending FINMA approval)</li>
-              <li>• 12-month institutional track record: Q2 2027</li>
-              <li>• Target Series A raise: Q2-Q3 2027, 18-24 months post-close, subject to milestones ($50-75M valuation expectation)</li>
-            </ul>
-          </div>
-          <div>
-            <div className="font-semibold text-slate-900 mb-1">Follow-On Access</div>
-            <ul className="space-y-1">
-              <li>• Post-close SAFE reference cap increases to $25M for new checks</li>
-              <li>• Option holders receive right of first offer on co-invest SMA allocations</li>
-              <li>• Performance sharing triggers after Series A to reward early capital</li>
-            </ul>
+          <div className="bg-purple-50 border border-purple-100 rounded-lg p-4">
+            <div className="text-xs uppercase tracking-wide text-purple-700 font-semibold mb-2">Opcionalidad</div>
+            <p>Conversión a equity común automática a 1.5× múltiplo de capital o en evento de liquidez (IPO/venta).</p>
           </div>
         </div>
       </div>
 
-      <div className="border border-slate-200">
-        <div className="bg-slate-50 p-4 border-b border-slate-200">
-          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Use of Proceeds</h3>
+      <div className="border border-slate-200 rounded-lg">
+        <div className="bg-slate-50 px-6 py-4 border-b border-slate-200">
+          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Uso de fondos</h3>
         </div>
         <div className="p-6">
-          <div className="grid grid-cols-4 gap-6">
-            <div className="text-center">
-              <div className="text-2xl font-light text-slate-900 mb-2">$2.0M</div>
-              <div className="text-sm uppercase tracking-wide text-slate-600 mb-2">SRO Acquisition</div>
-              <div className="text-sm text-slate-500">Complete purchase, unlock $72M (~CHF 60M) AUM platform</div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            <div>
+              <div className="text-2xl font-light text-slate-900 mb-1">$24.6M</div>
+              <div className="text-sm uppercase tracking-wide text-slate-600">Adquisiciones</div>
+              <div className="text-xs text-slate-500 mt-1">Pago inicial + earn-outs garantizados</div>
             </div>
-            <div className="text-center">
-              <div className="text-2xl font-light text-slate-900 mb-2">$1.5M</div>
-              <div className="text-sm uppercase tracking-wide text-slate-600 mb-2">Legal & Compliance</div>
-              <div className="text-sm text-slate-500">Regulatory documentation, fund structuring</div>
+            <div>
+              <div className="text-2xl font-light text-slate-900 mb-1">$14.4M</div>
+              <div className="text-sm uppercase tracking-wide text-slate-600">Integración IA/Web3</div>
+              <div className="text-xs text-slate-500 mt-1">Squads, licencias, tokenización, compliance</div>
             </div>
-            <div className="text-center">
-              <div className="text-2xl font-light text-slate-900 mb-2">$1.0M</div>
-              <div className="text-sm uppercase tracking-wide text-slate-600 mb-2">Team & Operations</div>
-              <div className="text-sm text-slate-500">Key hires, infrastructure, market entry</div>
+            <div>
+              <div className="text-2xl font-light text-slate-900 mb-1">$3.0M</div>
+              <div className="text-sm uppercase tracking-wide text-slate-600">Working capital</div>
+              <div className="text-xs text-slate-500 mt-1">Buffer regulatorio y contingencias</div>
             </div>
-            <div className="text-center">
-              <div className="text-2xl font-light text-slate-900 mb-2">$0.5M</div>
-              <div className="text-sm uppercase tracking-wide text-slate-600 mb-2">Working Capital</div>
-              <div className="text-sm text-slate-500">Operating buffer, contingency reserves</div>
+            <div>
+              <div className="text-2xl font-light text-slate-900 mb-1">$3.0M</div>
+              <div className="text-sm uppercase tracking-wide text-slate-600">Fondo de oportunidades</div>
+              <div className="text-xs text-slate-500 mt-1">Pipeline adicional (12 targets) y M&amp;A bolt-ons</div>
             </div>
-          </div>
-          <div className="mt-4 text-sm text-slate-500 space-y-1">
-            <div className="font-semibold text-slate-900">Deployment Timeline</div>
-            <div>• Months 1-2: Close SRO acquisition, finalize change-of-control filings.</div>
-            <div>• Months 1-6: Execute legal/compliance build-out (audit, policies, Luxembourg compartments).</div>
-            <div>• Months 3-9: Hire CTO, CCO, quant lead, operations team; integrate technology stack.</div>
-            <div>• Months 1-12: Maintain $0.5M buffer for working capital and regulatory capital requirements.</div>
           </div>
         </div>
       </div>
 
-      <div className="bg-slate-900 text-white p-6">
-        <div className="flex justify-between items-center">
-          <div>
-            <div className="text-base font-semibold mb-1">Post-Close Reference Cap</div>
-            <div className="text-sm text-slate-400">New SAFEs issued after SRO acquisition close</div>
+      <div className="border border-slate-200 rounded-lg">
+        <div className="bg-slate-50 px-6 py-4 border-b border-slate-200">
+          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Hitos y cronograma</h3>
+        </div>
+        <div className="p-6 grid grid-cols-1 md:grid-cols-4 gap-4 text-sm text-slate-700">
+          <div className="bg-slate-50 border border-slate-200 rounded p-4">
+            <div className="text-xs uppercase tracking-wide text-slate-600 font-semibold mb-1">Q1 2026</div>
+            <p>Cierre simultáneo de 3 targets (US$6.8M) + inicio integración IA.</p>
           </div>
-          <div className="text-3xl font-light">$25M</div>
+          <div className="bg-slate-50 border border-slate-200 rounded p-4">
+            <div className="text-xs uppercase tracking-wide text-slate-600 font-semibold mb-1">Q3 2026</div>
+            <p>Tokenización de productos core (30% AUM) + lanzamiento marketplace secundario.</p>
+          </div>
+          <div className="bg-slate-50 border border-slate-200 rounded p-4">
+            <div className="text-xs uppercase tracking-wide text-slate-600 font-semibold mb-1">Q1 2027</div>
+            <p>Comisiones totales ≥US$27M; apalancamiento &lt;2.0×; EBITDA ≥US$18M.</p>
+          </div>
+          <div className="bg-slate-50 border border-slate-200 rounded p-4">
+            <div className="text-xs uppercase tracking-wide text-slate-600 font-semibold mb-1">Q4 2027</div>
+            <p>Opciones de liquidez: Serie B estratégica, venta parcial o listar TechCo.</p>
+          </div>
         </div>
-        <div className="text-sm text-slate-400 mt-3 space-y-1">
-          <div>Post-close cap protects early investors by raising the valuation floor once regulatory transfer is complete.</div>
-          <div>Target Series A timing: 18-24 months post-close, Q2-Q3 2027 target (subject to track record milestones outlined above).</div>
-        </div>
+      </div>
+
+      <div className="text-sm text-slate-500">
+        Term sheet indicativo; sujeto a due diligence, aprobaciones de consejo y estructuración legal definitiva. Los retornos
+        proyectados no están garantizados.
       </div>
     </div>
   )

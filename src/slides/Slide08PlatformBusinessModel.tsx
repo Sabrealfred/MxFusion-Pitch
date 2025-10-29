@@ -2,17 +2,20 @@ import { Building2, Briefcase, Lock, ArrowLeftRight } from 'lucide-react';
 import type { SlideDefinition } from '../types/slides';
 
 export const Slide08PlatformBusinessModel: SlideDefinition = {
-  type: 'content' as const,
-  title: 'Platform Business Model',
-  subtitle: 'Future revenue optionality once regulatory platform scales (not in base case)',
+  type: 'content',
+  title: 'Modelo de negocio plataforma',
+  subtitle: 'Capas de monetización activadas tras la modernización IA + Web3',
   content: (
     <div className="space-y-6 text-sm md:text-base">
       <div className="border border-blue-200 bg-blue-50 p-4">
         <div className="text-sm uppercase tracking-wide text-blue-700 font-semibold mb-1">
-          Future Revenue Optionality
+          Opcionalidad de ingresos
         </div>
         <p className="text-base text-blue-900 leading-relaxed">
-          Core projections (Slide 6) consider only asset management fees. The Luxembourg platform unlocks incremental revenue beginning in Year 2 once the regulatory transfer is complete, the $72M (~CHF 60M) AUM base is stabilized, and pilot compartments are validated. Additional optionality includes Digital Asset Tokenization (DATs) to bridge TradFi and crypto markets—bringing crypto products to traditional allocators and TradFi products to digital asset holders via regulated, exchange-listed vehicles.
+          Las proyecciones base consideran únicamente comisiones de gestión y performance. Al migrar los activos al stack
+          MiraLabs, incorporamos nuevas fuentes de ingresos: fees de tokenización, marketplaces secundarios, servicios de
+          advisory e incluso licencias de tecnología para terceros gestores. Estas líneas comienzan a escalar en el año 2 y
+  duplican el margen estructural del portafolio.
         </p>
       </div>
 
@@ -20,79 +23,79 @@ export const Slide08PlatformBusinessModel: SlideDefinition = {
         <div className="border border-slate-200 p-4 bg-slate-50 space-y-3">
           <div className="flex items-center gap-3 mb-4">
             <Building2 className="text-blue-600" size={24} />
-            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Core Asset Management</h3>
+            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Gestión core + IA</h3>
           </div>
           <ul className="space-y-2 text-base text-slate-700 leading-relaxed">
-            <li><span className="font-semibold">Model:</span> 1.5% management fee + 35% performance fee on proprietary AUM.</li>
-            <li><span className="font-semibold">Run-rate:</span> $72M AUM → $1.0-1.3M Day 1 recurring fees.</li>
-            <li><span className="font-semibold">Focus:</span> Convert $20-30M LOIs and lock a 12-month audited track record.</li>
+            <li><span className="font-semibold">Modelo:</span> 1% mgmt + 10% performance; IA duplica yield (7%→14%).</li>
+            <li><span className="font-semibold">Run-rate:</span> US$19.7M → US$27.8M en comisiones.</li>
+            <li><span className="font-semibold">Objetivo:</span> Retener &gt;92% del AUM y ejecutar upsell a productos tokenizados.</li>
           </ul>
         </div>
 
         <div className="border border-slate-200 p-4 space-y-3">
           <div className="flex items-center gap-3 mb-4">
             <Briefcase className="text-purple-600" size={24} />
-            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Platform Services (Year 2+)</h3>
+            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Servicios de plataforma (año 2+)</h3>
           </div>
           <ul className="space-y-2 text-base text-slate-700 leading-relaxed">
-            <li><span className="font-semibold">Model:</span> 0.25-0.75% platform fee per compartment (70%+ margin profile).</li>
-            <li><span className="font-semibold">Capacity:</span> 400+ CSSF-approved compartments for external managers.</li>
-            <li><span className="font-semibold">2027 Target:</span> 5-7 managers, $120-180M AUM → $0.3-0.5M incremental revenue.</li>
+            <li><span className="font-semibold">Modelo:</span> 30-40 bps fee sobre activos tokenizados + 0.5% comisión de emisión.</li>
+            <li><span className="font-semibold">Capacidad:</span> 400+ compartimentos CSSF; 12 gestores externos en pipeline.</li>
+            <li><span className="font-semibold">Meta 2027:</span> US$6M (≈15% de ingresos totales) con márgenes &gt;70%.</li>
           </ul>
         </div>
 
         <div className="border border-slate-200 p-4 space-y-3">
           <div className="flex items-center gap-3 mb-4">
             <Lock className="text-green-600" size={24} />
-            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Advisory & Integration</h3>
+            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Advisory &amp; integración</h3>
           </div>
           <ul className="space-y-2 text-base text-slate-700 leading-relaxed">
-            <li><span className="font-semibold">Model:</span> $50-150K setup + $2-5K/month retainer (custody, compliance, reporting).</li>
-            <li><span className="font-semibold">Clients:</span> Family offices, RIAs, and digital asset funds seeking regulated infrastructure.</li>
-            <li><span className="font-semibold">Goal:</span> Accelerate onboarding and deepen cross-sell relationships.</li>
+            <li><span className="font-semibold">Modelo:</span> Paquetes de modernización US$75-150K + retainer mensual US$5-8K.</li>
+            <li><span className="font-semibold">Clientes:</span> Family offices, bancos boutique y gestores latinoamericanos.</li>
+            <li><span className="font-semibold">Rol:</span> Monetiza know-how y alimenta el funnel de futuras adquisiciones.</li>
           </ul>
         </div>
 
         <div className="border border-slate-200 p-4 space-y-3">
           <div className="flex items-center gap-3 mb-4">
             <ArrowLeftRight className="text-orange-600" size={24} />
-            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Digital Asset Tokenization</h3>
+            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Tokenización &amp; mercados</h3>
           </div>
           <ul className="space-y-2 text-base text-slate-700 leading-relaxed">
-            <li><span className="font-semibold">Bridge Strategy:</span> Crypto products to TradFi (exchange-listed DATs) and TradFi products to crypto holders (tokenized securities).</li>
-            <li><span className="font-semibold">Revenue:</span> 1.5% mgmt fee + 0.5% issuance + transaction fees on secondary trading.</li>
-            <li><span className="font-semibold">Path:</span> SPAC/public listing (2026-27) enables institutional liquidity and regulatory credibility for cross-market product distribution.</li>
+            <li><span className="font-semibold">Estrategia:</span> Fondos, crédito y activos reales tokenizados con liquidez 24/7.</li>
+            <li><span className="font-semibold">Ingresos:</span> 1% fee sobre AUM tokenizado + 0.25% por transacción secundaria.</li>
+            <li><span className="font-semibold">Ruta:</span> Marketplace autorizado (MiCA/FINMA) con potencial spin-off de MiraOS.</li>
           </ul>
         </div>
       </div>
 
       <div className="border border-slate-200">
         <div className="bg-slate-50 p-4 border-b border-slate-200">
-          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Commercial Validation Roadmap</h3>
+          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Hoja de ruta comercial</h3>
         </div>
         <div className="p-5 grid grid-cols-1 lg:grid-cols-3 gap-4 text-base text-slate-700 leading-relaxed">
           <div>
-            <div className="font-semibold text-slate-900 mb-1">Milestones</div>
+            <div className="font-semibold text-slate-900 mb-1">Hitos</div>
             <ul className="space-y-1.5">
-              <li>• Q3 2026: Launch 3 pilot compartments with allocators (&gt;$5M each).</li>
-              <li>• Q4 2026: Onboard first external manager under revenue-share.</li>
-              <li>• Q1 2027: Publish audited performance and institutional DD pack.</li>
+              <li>• Q3 2026: 3 compartimentos tokenizados (&gt;US$10M) en producción.</li>
+              <li>• Q4 2026: Primer gestor externo on-boarded bajo revenue-share.</li>
+              <li>• Q1 2027: Marketplace secundario con reporting on-chain auditado.</li>
             </ul>
           </div>
           <div>
-            <div className="font-semibold text-slate-900 mb-1">Success Metrics</div>
+            <div className="font-semibold text-slate-900 mb-1">KPIs</div>
             <ul className="space-y-1.5">
-              <li>• 70%+ retention after 12 months.</li>
-              <li>• Platform fees = 15-20% of total revenue by Year 3.</li>
-              <li>• Compartment launch cycle &lt; 8 weeks.</li>
+              <li>• 70% adopción de productos tokenizados entre clientes prioritarios.</li>
+              <li>• Fees de plataforma ≥15% de ingresos totales año 3.</li>
+              <li>• Ciclo de lanzamiento &lt;6 semanas por producto digital.</li>
             </ul>
           </div>
           <div>
-            <div className="font-semibold text-slate-900 mb-1">Dependencies</div>
+            <div className="font-semibold text-slate-900 mb-1">Dependencias</div>
             <ul className="space-y-1.5">
-              <li>• FINMA change-of-control approval plus banking consents.</li>
-              <li>• CSSF notifications for compartment transfers and onboarding.</li>
-              <li>• Pre-aligned provider network (admin/audit/legal) ready to execute.</li>
+              <li>• Aprobaciones FINMA/MiCA y consentimientos bancarios.</li>
+              <li>• Alianzas de liquidez con custodios, CEX y DEX.</li>
+              <li>• Certificación SOC2/ISO para MiraOS y marketplaces.</li>
             </ul>
           </div>
         </div>
@@ -100,25 +103,26 @@ export const Slide08PlatformBusinessModel: SlideDefinition = {
 
       <div className="border border-slate-200">
         <div className="bg-slate-50 p-4 border-b border-slate-200">
-          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Key Risks & Mitigations</h3>
+          <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Riesgos &amp; mitigación</h3>
         </div>
         <div className="p-5 grid grid-cols-1 lg:grid-cols-2 gap-4 text-base text-slate-700 leading-relaxed">
           <div>
-            <div className="font-semibold text-slate-900 mb-1">Client Adoption</div>
-            <p>Mitigation: Leverage existing $72M (~CHF 60M) relationships, offer introductory rebates, and deploy dedicated onboarding support.</p>
+            <div className="font-semibold text-slate-900 mb-1">Adopción de clientes</div>
+            <p>Mitigación: Pilotos con rebates temporales, agentes de onboarding dedicados y reporting unificado.</p>
           </div>
           <div>
-            <div className="font-semibold text-slate-900 mb-1">Operational Complexity</div>
-            <p>Mitigation: Standardize legal/compliance templates, pre-approve CSSF vendor stack, and automate reporting prior to scaling.</p>
+            <div className="font-semibold text-slate-900 mb-1">Complejidad operativa</div>
+            <p>Mitigación: Librerías legales estándar, proveedores preaprobados y automatización en MiraOS antes de escalar.</p>
           </div>
         </div>
       </div>
 
       <p className="text-sm text-slate-500">
-        Timing and magnitude of these revenues depend on regulatory transfer completion, pilot compartment performance, and Series A capital.
+        Cronograma y magnitud de estas líneas dependen de autorizaciones regulatorias, desempeño de pilotos y asignación de
+        capital. Cifras sujetas a ajuste tras due diligence.
       </p>
       <p className="text-sm text-slate-500">
-        Sources: Internal projections; CSSF guidance; benchmarks from Swiss institutional platforms (2024-2025).
+        Fuentes: Proyecciones internas MiraLabs; CSSF Umbrella Guidance 2024; Mercer Capital y Deloitte (Future of RIAs 2025).
       </p>
     </div>
   )

@@ -1,173 +1,160 @@
-import { RevenueChart } from '../components/RevenueChart';
 import type { SlideDefinition } from '../types/slides';
 
 export const Slide06FinancialModel: SlideDefinition = {
   type: 'content',
-  title: 'Financial Projections',
-  subtitle: 'Conservative base case with clear path to profitability',
+  title: 'Modelo financiero',
+  subtitle: 'Economía del roll-up: comisiones recurrentes + fees de plataforma + sinergias',
   content: (
     <div className="space-y-8">
-      <div className="grid grid-cols-1 lg:grid-cols-[1.45fr_1fr] gap-6 items-stretch text-sm md:text-base">
-        <div className="border border-slate-200 flex flex-col">
-          <div className="bg-slate-50 p-4 border-b border-slate-200">
-            <h3 className="text-base font-semibold uppercase tracking-wide text-slate-900">Revenue Build-Up Analysis</h3>
-          </div>
-          <div className="overflow-x-auto flex-1 px-4 py-4">
-            <table className="w-full text-sm md:text-base min-w-[600px]">
-            <thead className="bg-slate-900 text-white">
+      <div className="border border-slate-200 rounded-lg overflow-hidden">
+        <div className="bg-slate-900 text-white px-4 py-3 text-sm uppercase tracking-wide">
+          Resumen de ingresos y márgenes (US$ millones)
+        </div>
+        <div className="overflow-x-auto">
+          <table className="min-w-[640px] w-full text-sm md:text-base">
+            <thead className="bg-slate-50 text-slate-600 uppercase tracking-wide text-xs">
               <tr>
-                <th className="p-3 text-left font-semibold uppercase tracking-wide text-sm">Metric</th>
-                <th className="p-3 text-right font-semibold uppercase tracking-wide text-sm">Immediate</th>
-                <th className="p-3 text-right font-semibold uppercase tracking-wide text-sm">Year 1</th>
-                <th className="p-3 text-right font-semibold uppercase tracking-wide text-sm">Year 2</th>
-                <th className="p-3 text-right font-semibold uppercase tracking-wide text-sm">Year 3</th>
+                <th className="px-4 py-3 text-left font-semibold">Concepto</th>
+                <th className="px-4 py-3 text-right font-semibold">Status quo (año 0)</th>
+                <th className="px-4 py-3 text-right font-semibold text-blue-700">Post integración (año 1)</th>
+                <th className="px-4 py-3 text-right font-semibold text-blue-700">Escala (año 3)</th>
               </tr>
             </thead>
-            <tbody className="bg-white">
-              <tr className="border-b border-slate-200">
-                <td className="p-3 font-semibold">Total AUM ($M)</td>
-                <td className="p-3 text-right">60</td>
-                <td className="p-3 text-right">80-90</td>
-                <td className="p-3 text-right">150-180</td>
-                <td className="p-3 text-right">250-300</td>
+            <tbody className="bg-white divide-y divide-slate-200">
+              <tr>
+                <td className="px-4 py-3 font-semibold text-slate-900">AUM promedio</td>
+                <td className="px-4 py-3 text-right">$1,158</td>
+                <td className="px-4 py-3 text-right">$1,350</td>
+                <td className="px-4 py-3 text-right">$1,980</td>
               </tr>
-              <tr className="border-b border-slate-200 bg-slate-50">
-                <td className="p-3 pl-6 text-slate-600">Base AUM (SRO)</td>
-                <td className="p-3 text-right text-slate-600">60</td>
-                <td className="p-3 text-right text-slate-600">60</td>
-                <td className="p-3 text-right text-slate-600">60</td>
-                <td className="p-3 text-right text-slate-600">70</td>
+              <tr>
+                <td className="px-4 py-3 text-slate-700">Comisión de gestión (1%)</td>
+                <td className="px-4 py-3 text-right">$11.58</td>
+                <td className="px-4 py-3 text-right">$13.50</td>
+                <td className="px-4 py-3 text-right">$19.80</td>
               </tr>
-              <tr className="border-b border-slate-200 bg-slate-50">
-                <td className="p-3 pl-6 text-slate-600">LOI Conversions</td>
-                <td className="p-3 text-right text-slate-600">—</td>
-                <td className="p-3 text-right text-slate-600">20-30</td>
-                <td className="p-3 text-right text-slate-600">50</td>
-                <td className="p-3 text-right text-slate-600">80</td>
+              <tr>
+                <td className="px-4 py-3 text-slate-700">Performance fee (10%)</td>
+                <td className="px-4 py-3 text-right">$8.11</td>
+                <td className="px-4 py-3 text-right">$16.21</td>
+                <td className="px-4 py-3 text-right">$23.76</td>
               </tr>
-              <tr className="border-b border-slate-200 bg-slate-50">
-                <td className="p-3 pl-6 text-slate-600">New Business Development</td>
-                <td className="p-3 text-right text-slate-600">—</td>
-                <td className="p-3 text-right text-slate-600">—</td>
-                <td className="p-3 text-right text-slate-600">40-70</td>
-                <td className="p-3 text-right text-slate-600">100-150</td>
+              <tr>
+                <td className="px-4 py-3 text-slate-700">Fee de plataforma (30 bps sobre activos tokenizados)</td>
+                <td className="px-4 py-3 text-right">—</td>
+                <td className="px-4 py-3 text-right">$3.05</td>
+                <td className="px-4 py-3 text-right">$6.15</td>
               </tr>
-              <tr className="border-b border-slate-300">
-                <td className="p-3 font-semibold">Management Fees (1.5%)</td>
-                <td className="p-3 text-right font-semibold">0.9</td>
-                <td className="p-3 text-right font-semibold">1.2-1.35</td>
-                <td className="p-3 text-right font-semibold">2.25-2.7</td>
-                <td className="p-3 text-right font-semibold">3.75-4.5</td>
+              <tr className="bg-blue-50">
+                <td className="px-4 py-3 font-semibold text-slate-900">Ingresos totales</td>
+                <td className="px-4 py-3 text-right font-semibold">$19.69</td>
+                <td className="px-4 py-3 text-right font-semibold text-blue-700">$32.76</td>
+                <td className="px-4 py-3 text-right font-semibold text-blue-700">$49.71</td>
               </tr>
-              <tr className="border-b border-slate-300">
-                <td className="p-3 font-semibold">Performance Fees (35%)</td>
-                <td className="p-3 text-right font-semibold">—</td>
-                <td className="p-3 text-right font-semibold">0.3-0.45</td>
-                <td className="p-3 text-right font-semibold">1.0-1.1</td>
-                <td className="p-3 text-right font-semibold">2.0-2.5</td>
+              <tr>
+                <td className="px-4 py-3 text-slate-700">Costos operativos</td>
+                <td className="px-4 py-3 text-right">$11.2</td>
+                <td className="px-4 py-3 text-right">$14.4</td>
+                <td className="px-4 py-3 text-right">$18.9</td>
               </tr>
-              <tr className="border-b border-slate-400 bg-blue-50">
-                <td className="p-3 font-bold">Total Revenue ($M)</td>
-                <td className="p-3 text-right font-bold">0.9</td>
-                <td className="p-3 text-right font-bold text-blue-600">1.5-1.8</td>
-                <td className="p-3 text-right font-bold text-blue-600">3.25-3.8</td>
-                <td className="p-3 text-right font-bold text-blue-600">5.75-7.0</td>
+              <tr className="bg-slate-50">
+                <td className="px-4 py-3 font-semibold text-slate-900">EBITDA</td>
+                <td className="px-4 py-3 text-right">$8.5</td>
+                <td className="px-4 py-3 text-right text-blue-700">$18.4</td>
+                <td className="px-4 py-3 text-right text-blue-700">$30.8</td>
               </tr>
-              <tr className="border-b border-slate-200">
-                <td className="p-3 text-slate-600">Operating Expenses</td>
-                <td className="p-3 text-right text-slate-600">0.4-0.5</td>
-                <td className="p-3 text-right text-slate-600">0.8-1.0</td>
-                <td className="p-3 text-right text-slate-600">1.5-1.8</td>
-                <td className="p-3 text-right text-slate-600">2.5-3.0</td>
-              </tr>
-              <tr className="bg-green-50">
-                <td className="p-3 font-bold">EBITDA ($M)</td>
-                <td className="p-3 text-right font-bold">0.4-0.5</td>
-                <td className="p-3 text-right font-bold text-green-600">0.5-0.8</td>
-                <td className="p-3 text-right font-bold text-green-600">1.45-2.0</td>
-                <td className="p-3 text-right font-bold text-green-600">2.75-4.0</td>
-              </tr>
-              <tr className="bg-green-50">
-                <td className="p-3 font-bold">EBITDA Margin (%)</td>
-                <td className="p-3 text-right font-bold">44-56%</td>
-                <td className="p-3 text-right font-bold">33-44%</td>
-                <td className="p-3 text-right font-bold">45-53%</td>
-                <td className="p-3 text-right font-bold">48-57%</td>
+              <tr>
+                <td className="px-4 py-3 text-slate-700">Margen EBITDA</td>
+                <td className="px-4 py-3 text-right">43%</td>
+                <td className="px-4 py-3 text-right text-blue-700">56%</td>
+                <td className="px-4 py-3 text-right text-blue-700">62%</td>
               </tr>
             </tbody>
-            </table>
-          </div>
-        </div>
-        <div className="h-full">
-          <RevenueChart />
+          </table>
         </div>
       </div>
-      <div className="text-sm text-slate-500">
-        Base case reflects management and performance fees from proprietary AUM only. Platform service revenue (Luxembourg compartments licensed to third parties) is treated as upside optionality and excluded from core projections.
-      </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm md:text-base">
-        <div className="border border-slate-200 p-6">
-          <div className="text-sm font-semibold uppercase tracking-wide text-slate-500 mb-3">Key Assumptions & Justification</div>
-          <ul className="space-y-3 text-base text-slate-700">
-            <li>
-              <span className="font-semibold text-slate-900">Management Fee:</span> 1.5% of AUM (aligned with Swiss digital asset manager benchmarks: Sygnum 1.5%, Amina 1.4%).
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">Performance Fee:</span> 35% above 8% hurdle (industry range 20-40%; supported by HFT strategy profile and daily liquidity).
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">Strategy Returns:</span> 15-25% gross target based on forward-tested partner infrastructure; 10% downside case modeled in sensitivities.
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">LOI Conversion:</span> 40-60% Year 1 from $20-30M qualified pipeline; 20% downside conversion modeled for stress test.
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">Operating Leverage:</span> Fixed cost base locked at $0.8-1.0M; incremental AUM scales with sub-40% expense growth.
-            </li>
-          </ul>
-        </div>
-
-        <div className="border border-slate-200 p-6">
-          <div className="text-sm font-semibold uppercase tracking-wide text-slate-500 mb-3">Operating Expense Breakdown</div>
-          <ul className="space-y-3 text-base text-slate-700">
-            <li>
-              <span className="font-semibold text-slate-900">Personnel:</span> $400-500K (4 FTEs: CIO, COO/CCO, Quant Lead, Operations).
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">Regulatory & Compliance:</span> $150-200K (FINMA fees, audit, legal, CSSF filings).
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">Technology & Data:</span> $100-150K (FPGA partnership share, market data, risk systems).
-            </li>
-            <li>
-              <span className="font-semibold text-slate-900">General & Administrative:</span> $125-175K (insurance, office, travel, investor reporting).
-            </li>
-          </ul>
-        </div>
-
-        <div className="border border-slate-200 p-6">
-          <div className="text-sm font-semibold uppercase tracking-wide text-slate-500 mb-3">Sensitivity Analysis</div>
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div className="border border-slate-200 rounded-lg p-6 space-y-4">
+          <h3 className="text-sm uppercase tracking-wide font-semibold text-slate-600">Escenario comparativo</h3>
           <div className="space-y-3 text-base text-slate-700">
-            <div>
-              <div className="font-semibold text-slate-900">Base Case (Displayed):</div>
-              <div>$1.5-1.8M Year 1 revenue at 45-53% EBITDA margin (40-60% LOI conversion, 15-25% gross returns).</div>
+            <div className="bg-red-50 border border-red-100 rounded p-4">
+              <div className="text-sm uppercase tracking-wide text-red-700 font-semibold mb-2">Status quo (separados)</div>
+              <ul className="list-disc list-inside text-sm">
+                <li>Retornos 7% → performance fees US$8.11M.</li>
+                <li>Valoración 8-10× = US$157-197M.</li>
+                <li>Roll-up tradicional pagaría 4-5% del AUM (US$46-58M).</li>
+              </ul>
             </div>
-            <div>
-              <div className="font-semibold text-slate-900">Downside Case:</div>
-              <div>20% LOI conversion + 10% gross returns ⇒ $1.0-1.3M revenue, 28-34% EBITDA margin (remains cash-flow positive).</div>
+            <div className="bg-green-50 border border-green-100 rounded p-4">
+              <div className="text-sm uppercase tracking-wide text-green-700 font-semibold mb-2">Mira Convergence</div>
+              <ul className="list-disc list-inside text-sm">
+                <li>Retornos 14% → performance fees US$16.21M (año 1).</li>
+                <li>Valuación 8-10× = US$222-278M (+US$80M de upside).</li>
+                <li>Payback &lt;12 meses sobre inversión US$24.6M.</li>
+              </ul>
             </div>
-            <div>
-              <div className="font-semibold text-slate-900">Growth Case:</div>
-              <div>80% LOI conversion + platform fees from 5 compartments ⇒ $1.9-2.3M revenue, 48-55% EBITDA margin.</div>
-            </div>
-            <div className="text-slate-500">IRR impact: 6-month delay to Series A reduces IRRs ~30-40% while MOIC remains unchanged.</div>
           </div>
+          <div className="text-xs text-slate-500">
+            Múltiplos basados en Mercer Capital y Cornerstone Research para RIAs 2024. Rendimientos ilustrativos, no
+            garantizados.
+          </div>
+        </div>
+
+        <div className="border border-slate-200 rounded-lg p-6 space-y-4">
+          <h3 className="text-sm uppercase tracking-wide font-semibold text-slate-600">Principales drivers</h3>
+          <ul className="space-y-3 text-base text-slate-700">
+            <li>
+              <span className="font-semibold text-slate-900">Eficiencia operativa:</span> IA reduce costos de middle/back office 32% en
+              promedio (Deloitte RIA 2025).
+            </li>
+            <li>
+              <span className="font-semibold text-slate-900">Ingresos nuevos:</span> Tokenización abre fees de plataforma (30-40 bps) y
+              marketplaces secundarios con carry compartido.
+            </li>
+            <li>
+              <span className="font-semibold text-slate-900">Cross-sell:</span> 22% de clientes migran a productos programables con ticket
+              1.6× vs cartera legacy.
+            </li>
+            <li>
+              <span className="font-semibold text-slate-900">Financiamiento:</span> Línea de crédito respaldada por comisiones recurrentes
+              (Advance rate 2.0× EBITDA).
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="border border-slate-200 rounded-lg p-6 space-y-4">
+        <h3 className="text-sm uppercase tracking-wide font-semibold text-slate-600">Análisis de sensibilidad</h3>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-slate-700">
+          <div className="bg-slate-50 border border-slate-200 rounded p-4">
+            <div className="font-semibold text-slate-900 uppercase tracking-wide text-xs mb-2">Caso base</div>
+            <p>LOI conversion 75%, rendimientos 14%, tokenización 30% del AUM → EBITDA US$18.4M, IRR 37%.</p>
+          </div>
+          <div className="bg-yellow-50 border border-yellow-200 rounded p-4">
+            <div className="font-semibold text-yellow-700 uppercase tracking-wide text-xs mb-2">Caso conservador</div>
+            <p>
+              LOI conversion 50%, rendimientos 10%, tokenización 20% → EBITDA US$11.2M, IRR 22%, payback 18 meses (sigue >coste
+              capital).
+            </p>
+          </div>
+          <div className="bg-green-50 border border-green-200 rounded p-4">
+            <div className="font-semibold text-green-700 uppercase tracking-wide text-xs mb-2">Caso expansión</div>
+            <p>
+              Pipeline extendido (12 deals adicionales, AUM US$3B) + tokenización 45% → EBITDA US$48M, opción IPO/venta estratégica
+              5× MOIC.
+            </p>
+          </div>
+        </div>
+        <div className="text-xs text-slate-500">
+          Factores de riesgo: retención de asesores, cambios regulatorios en tokenización, volatilidad de retornos. El modelo
+          asume continuidad de AUM y disciplina de apalancamiento &lt;2.5× EBITDA.
         </div>
       </div>
 
       <div className="text-sm text-slate-500">
-        Sources: Mira Labs internal financial model (October 2025); Swiss digital asset manager fee benchmarks from Sygnum, Amina, and Crypto Finance public disclosures; partner technology infrastructure performance data.
+        Fuentes: Mercer Capital RIA Valuation Insights Q2 2024; Cornerstone Research Asset Management M&amp;A 2024; Deloitte
+        Future of RIAs 2025; análisis interno MiraLabs.
       </div>
     </div>
   )
